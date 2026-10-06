@@ -1,0 +1,827 @@
+[
+  {
+    "id": "BOOK-001",
+    "kind": "book",
+    "title": "High Speed Digital Design: A Handbook of Black Magic",
+    "authors": [
+      "Howard Johnson",
+      "Martin Graham"
+    ],
+    "publisher": "Pearson / Prentice Hall",
+    "year": 1993,
+    "edition_or_revision": "1st edition",
+    "url": "https://www.informit.com/store/high-speed-digital-design-a-handbook-of-black-magic-9780133957242",
+    "doi": null,
+    "isbn": "9780133957242",
+    "access_status": "metadata_verified",
+    "reviewed_sections": [],
+    "supports": [],
+    "limitations": "Only publisher metadata, description, and contents were checked; the book was not obtained or read in full. Do not extract unseen thresholds. Examples from 1993 require current device/interface applicability review.",
+    "checked_on": "2026-09-23",
+    "evidence": "The official InformIT product page lists both authors, publication on April 8, 1993, first edition, 464 pages, and ISBN-13 978-0-13-395724-2.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "BOOK-003",
+    "kind": "book",
+    "title": "Signal and Power Integrity - Simplified",
+    "authors": [
+      "Eric Bogatin"
+    ],
+    "publisher": "Pearson",
+    "year": 2018,
+    "edition_or_revision": "3rd edition",
+    "url": "https://www.informit.com/store/signal-and-power-integrity-simplified-9780134513416",
+    "doi": null,
+    "isbn": "9780134513416",
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "Publisher online sample, The Physical Basis of Transmission Lines, section 7.1 Forget the Word Ground, online page 1/21: https://www.informit.com/articles/article.aspx?p=2916283",
+      "Section 7.13 Return Paths, online page 13/21: https://www.informit.com/articles/article.aspx?p=2916283&seqNum=13",
+      "Section 7.14 When Return Paths Switch Reference Planes, online page 14/21: https://www.informit.com/articles/article.aspx?p=2916283&seqNum=14; text reviewed, image formulas/numerical values not independently verified"
+    ],
+    "supports": [
+      "BAS-001",
+      "BAS-002"
+    ],
+    "limitations": "Only the listed lawful sample-chapter text was reviewed, not the whole book. Printed page numbers were not verified. Image formulas and example model values were not independently recalculated; no universal frequency, return-via spacing, or cross-reference capacitor value follows.",
+    "checked_on": "2026-09-23",
+    "evidence": "The official product page confirms the author, third edition, January 2, 2018 publication, 992 pages, and ISBN, and links the sample chapter. Sections 7.13 and 7.14 discuss discontinuous returns, loop inductance, same-net reference connections, and coupling between different reference potentials.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "HANDBOOK-NBS100",
+    "kind": "handbook",
+    "title": "Copper Wire Tables (National Bureau of Standards Handbook 100)",
+    "authors": [
+      "Office of Engineering Standards, Institute for Applied Technology, U.S. National Bureau of Standards"
+    ],
+    "publisher": "U.S. National Bureau of Standards; official archive hosted by NIST",
+    "year": 1966,
+    "edition_or_revision": "Issued February 21, 1966; supersedes Circular 31",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/hb/nbshandbook100.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "Title page, PDF p.3",
+      "Printed p.3 / PDF p.9: IACS resistivity and temperature coefficient",
+      "Printed p.40 / PDF p.46: resistivity definitions and standard annealed copper"
+    ],
+    "supports": [
+      "DC-001"
+    ],
+    "limitations": "Selected pages read and visually checked, not the full handbook. Historical material/resistivity reference for standard annealed copper, not PCB ampacity, electrodeposited foil qualification or a thermal model. Real material and operating temperature must be established separately.",
+    "checked_on": "2026-09-23",
+    "evidence": "Official NIST PDF inspected as text and rendered pages. Printed p.3 gives 1.7241 microohm-cm at 20 C; printed p.40 defines volume resistivity as resistance times area divided by length. No wire ampacity table is transferred to PCB traces.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "OSS-ESPRESSIF",
+    "kind": "open_source_project",
+    "title": "Espressif Hardware Design Guidelines",
+    "authors": [
+      "Espressif Systems"
+    ],
+    "publisher": "Espressif Systems",
+    "year": 2026,
+    "edition_or_revision": "caa8ff8402f81b18dfefe4c872e7880cd0566b99",
+    "url": "https://github.com/espressif/esp-hardware-design-guidelines/tree/caa8ff8402f81b18dfefe4c872e7880cd0566b99",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "README.md: License",
+      "docs/en/pcb-layout-design.rst: General Principles, Crystal, RF (conditional source; target-specific includes not fully reviewed)"
+    ],
+    "supports": [
+      "OSS-001"
+    ],
+    "limitations": "Read selected source sections, not all per-chip includes or figures. Must resolve IDF_TARGET conditions and consult rendered guide for the actual chip; no measurement performed.",
+    "checked_on": "2026-09-23",
+    "evidence": "Read raw commit-pinned source. Crystal rules and RF reference-plane exceptions are target-conditional; RF antenna section calls for simulation and development-board testing.",
+    "license": "Documentation CC-BY-SA-4.0; code Apache-2.0, per README (GitHub license badge alone is insufficient).",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "OSS-KICAD",
+    "kind": "open_source_project",
+    "title": "KiCad DRC providers: track width and differential pair coupling",
+    "authors": [
+      "KiCad Developers"
+    ],
+    "publisher": "KiCad project (GitHub source mirror)",
+    "year": 2026,
+    "edition_or_revision": "48340549661ce36e91519b7c9fa114a34d8f7f2f",
+    "url": "https://github.com/KiCad/kicad-source-mirror/tree/48340549661ce36e91519b7c9fa114a34d8f7f2f",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "pcbnew/drc/drc_test_provider_track_width.cpp: Run",
+      "pcbnew/drc/drc_test_provider_diff_pair_coupling.cpp: constraint type selection",
+      "LICENSE.README"
+    ],
+    "supports": [
+      "OSS-003"
+    ],
+    "limitations": "Static reading of selected source only; no KiCad build or live DRC run. Geometric checks do not establish impedance, thermal or EMC compliance.",
+    "checked_on": "2026-09-23",
+    "evidence": "Track width Run explicitly skips checks if no TRACK_WIDTH_CONSTRAINT; checks actual segments/arcs against per-layer resolved limits. Differential-pair provider uses gap and maximum-uncoupled constraints.",
+    "license": "Project distribution GPL-3.0-or-later with listed exceptions; read track-width file header GPL-2.0-or-later. No upstream code copied into this repository.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "DATASHEET-TI-CC2652R",
+    "kind": "datasheet",
+    "title": "CC2652R SimpleLink Wireless MCU datasheet",
+    "authors": [
+      "Texas Instruments"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2023,
+    "edition_or_revision": "SWRS207J; revised November 2023",
+    "url": "https://www.ti.com/lit/ds/symlink/cc2652r.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-2 and p.11 section 8.9"
+    ],
+    "supports": [
+      "RF-001"
+    ],
+    "limitations": "Only device identity, listed protocols/packages and RF frequency specifications read. Not the entire datasheet or a matching-network/antenna design. Silicon frequency range does not authorize radio operation in any jurisdiction or prove protocol certification.",
+    "checked_on": "2026-09-23",
+    "evidence": "Official TI PDF text inspected; rendered p.11 section 8.9 visually checked: 2360–2500 MHz silicon RF range. Text on pp.1-2 gives a 2400–2480 MHz application example and RGZ VQFN48 package. Used only for source applicability screening, not trace geometry.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "DATASHEET-TI-CC1310",
+    "kind": "datasheet",
+    "title": "CC1310 SimpleLink Wireless MCU datasheet",
+    "authors": [
+      "Texas Instruments"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2018,
+    "edition_or_revision": "SWRS181D; revised July 2018",
+    "url": "https://www.ti.com/lit/ds/symlink/cc1310.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-2 and p.16 section 5.5"
+    ],
+    "supports": [
+      "RF-001"
+    ],
+    "limitations": "Only device identity, listed protocols/packages and RF frequency specifications read. Not the entire datasheet or a matching-network/antenna design. Silicon frequency range does not authorize radio operation in any jurisdiction or prove protocol certification.",
+    "checked_on": "2026-09-23",
+    "evidence": "Official TI PDF text inspected; rendered p.16 section 5.5 visually checked: multiple sub-1GHz ranges, including 861–1054 MHz. Text on pp.1-2 lists RGZ VQFN48, RHB VQFN32 and RSM VQFN32 packages. Used only for source applicability screening, not trace geometry.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SLYT614",
+    "kind": "application_note",
+    "title": "Five steps to a great PCB layout for a step-down converter",
+    "authors": [
+      "Chris Glaser"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2015,
+    "edition_or_revision": "SLYT614; Analog Applications Journal, 1Q 2015, pp.11-14",
+    "url": "https://www.ti.com/lit/an/slyt614/slyt614.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-4 (printed pp.11-14): Steps 1-5; Special considerations; Figs.1-7 and references"
+    ],
+    "supports": [
+      "PWR-001",
+      "PWR-002",
+      "PWR-003",
+      "PWR-006"
+    ],
+    "limitations": "The four technical pages were reviewed; regional/legal pages add no technical evidence. Applies to TPS62xxx integrated buck examples, especially TPS62130A. Grounding, VOS, WCSP exceptions, and per-ampere via heuristics are not universal.",
+    "checked_on": "2026-09-23",
+    "evidence": "Places the input capacitor before other power parts; a dedicated VOS route must not interrupt the more critical PGND path. WCSP examples discuss switch-node routing beneath the input capacitor or through vias.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SLVA773",
+    "kind": "application_note",
+    "title": "Five Steps to a Good PCB Layout of a Boost Converter",
+    "authors": [
+      "Texas Instruments"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2016,
+    "edition_or_revision": "SLVA773; May 2016; PDF cover labels User’s Guide",
+    "url": "https://www.ti.com/lit/an/slva773/slva773.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-7: Introduction; steps 1-5; Conclusion; References"
+    ],
+    "supports": [
+      "PWR-001",
+      "PWR-002",
+      "PWR-003",
+      "PWR-006"
+    ],
+    "limitations": "Technical content was reviewed, excluding legal pages as evidence. Scope is TPS61236/TPS61xxx boost examples. Input continuity, placement order, and sizing must not be generalized across topologies or modes; no transferable thermal ampacity model is supplied.",
+    "checked_on": "2026-09-23",
+    "evidence": "Prioritizes the output capacitor to reduce pulsed-loop parasitics, then inductor/optional snubber, input, and small-signal circuitry. Avoids FB parallel to SW. Page 6 also illustrates a continuous plane arranged around actual power returns.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SNVA021",
+    "kind": "application_note",
+    "title": "AN-1149 Layout Guidelines for Switching Power Supplies",
+    "authors": [
+      "Texas Instruments"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2013,
+    "edition_or_revision": "SNVA021C; October 1999, revised April 2013",
+    "url": "https://www.ti.com/lit/an/snva021c/snva021c.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-4: abstract; sections 1-6; text descriptions of good/bad boost layouts"
+    ],
+    "supports": [
+      "PWR-003",
+      "PWR-006"
+    ],
+    "limitations": "Historical general application note. The 15 mil/A and one-via-per-200 mA heuristics lack conditions sufficient for a universal copper/temperature/plating rule. No unmarked dimensions were inferred from figures.",
+    "checked_on": "2026-09-23",
+    "evidence": "Reviews feedback separation from inductors/noisy power paths and close input/compensation connections. Different per-via advice from SLVA773 illustrates why numerical heuristics cannot be generalized without their assumptions.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SNVA803",
+    "kind": "application_note",
+    "title": "Improve High-Current DC/DC Regulator EMI Performance for Free With Optimized Power Stage Layout",
+    "authors": [
+      "Timothy Hegarty"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2019,
+    "edition_or_revision": "SNVA803; September 2019; technical note",
+    "url": "https://www.ti.com/lit/ab/snva803/snva803.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-2: Conventional Layout Designs; Switching Loop Optimization; Results and Discussion; Extension to High-Current Applications",
+      "PDF p.2 rendered and visually reviewed: Figs.3-6 including switching-loop cross-section and measured waveforms"
+    ],
+    "supports": [
+      "PWR-002",
+      "PWR-004"
+    ],
+    "limitations": "The layout/waveform comparison applies to the stated LM5146-Q1 stage, not complete system EMC. Technical date is 2019; 2020 processing/legal-page metadata is not a technical revision.",
+    "checked_on": "2026-09-23",
+    "evidence": "Figure 5 compares vertical/horizontal loops at 48 V input, 12 V output, 8 A load, with approximately 58 V versus 62 V peaks and a reported 4 V reduction. Figure 4 shows tightly coupled L1/L2 return geometry.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SLVA959",
+    "kind": "application_note",
+    "title": "Best Practices for Board Layout of Motor Drivers",
+    "authors": [
+      "Motor Drive Business Unit"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2021,
+    "edition_or_revision": "SLVA959B; November 2018, revised October 2021",
+    "url": "https://www.ti.com/lit/an/slva959b/slva959b.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF p.1: cover and table of contents",
+      "PDF pp.16-24: sections 4, 5 and beginning of 6, general routing, capacitors and MOSFET power-stage placement",
+      "PDF pp.30-34: sections 7.1-7.9, current-sense topology, placement, routing, net ties, filters and Kelvin connections",
+      "PDF pp.25-29: MOSFET placement, high-current loops and VDRAIN Kelvin sense"
+    ],
+    "supports": [
+      "PWR-004",
+      "PWR-005"
+    ],
+    "limitations": "Only listed sections were reviewed, not all 36 pages. TI DRV motor-driver context; starting widths, ground partitions, and corners are conditional. The technical revision is October 2021, not the PDF generation date in 2022.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 7.7 uses net ties to preserve sensing endpoints; 7.8 places input filters near the amplifier; 7.9 discusses Kelvin and symmetric layout. Section 4 coordinates gate and corresponding source return.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SLLA414",
+    "kind": "application_note",
+    "title": "High-Speed Layout Guidelines for Signal Conditioners and USB Hubs",
+    "authors": [
+      "Texas Instruments"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2026,
+    "edition_or_revision": "SLLA414A; August 2025, revised January 2026",
+    "url": "https://www.ti.com/lit/an/slla414a/slla414a.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-13: scope, protocol examples, impedance, skew, return paths, reference planes and differential routing",
+      "PDF pp.15-22: via stubs, back-drilling, anti-pads, pad discontinuities, stackups, ESD/EMI layout"
+    ],
+    "supports": [
+      "HS-001",
+      "HS-002",
+      "HS-003",
+      "HS-004",
+      "HS-005"
+    ],
+    "limitations": "Protocol summaries are guidance rather than complete precise interface specifications. Do not generalize 5W, 200 mil stitching distance, 15 mil stubs, 60% pad voiding, or recommended layer counts. Page 14 connector details were not reviewed.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 3.3 distinguishes intra-pair/inter-pair skew, including an example where USB TX and RX do not need mutual length matching. Section 3.5 discusses plane splits and transition returns; 4.14 covers entry protection and separation of protected/unprotected paths.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SWRA640",
+    "kind": "application_note",
+    "title": "CC13xx/CC26xx Hardware Configuration and PCB Design Considerations",
+    "authors": [
+      "Texas Instruments"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2024,
+    "edition_or_revision": "SWRA640H; December 2018, revised May 2024",
+    "url": "https://www.ti.com/lit/an/swra640h/swra640h.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF p.1: scope and contents",
+      "PDF pp.15-20: sections 4.1-4.11, PCB layout, balun/filter, decoupling, crystal return, RF lines and EM simulation"
+    ],
+    "supports": [
+      "ANA-002",
+      "ANA-005",
+      "HS-001",
+      "HS-002",
+      "HS-006"
+    ],
+    "limitations": "Only PCB-layout sections were reviewed, not every reference board, antenna chapter, or radio certification. Applies to listed CC13xx/CC26xx platforms; it does not supply matching values for arbitrary RF chips or bands.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 4.1 notes balun retuning after top-to-ground spacing changes. Section 4.3 describes a deliberately lengthened LP-EM-CC1354P10-6 RF path included in matching optimization. Section 4.11 compares custom/reference-board S-parameters.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SNVU591",
+    "kind": "reference_design",
+    "title": "LM5146-Q1 EVM User’s Guide",
+    "authors": [
+      "Texas Instruments"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2018,
+    "edition_or_revision": "SNVU591; November 2018; LM5146-Q1-EVM12V",
+    "url": "https://www.ti.com/lit/ug/snvu591/snvu591.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-4: scope, evaluation safety and contents",
+      "PDF pp.6-7: EVM description and electrical specifications",
+      "PDF pp.10-13: test setup/procedure, measurement limitations, efficiency and output ripple",
+      "PDF pp.18-20: load transient, thermal and CISPR 25 conducted EMI test conditions",
+      "PDF pp.23-24: 4-layer 2-oz copper layout; p.23 rendered and visually reviewed",
+      "PDF p.20 rendered and visually reviewed: Fig.18 spectra, detectors, limits and shield condition"
+    ],
+    "supports": [
+      "PWR-002",
+      "PWR-006"
+    ],
+    "limitations": "Public evaluation-board results, not measurements by this skill. Full BOM/manufacturing files were not checked. Current depends on airflow; conducted-EMI results use an added shield. Conflicting efficiency summaries on pages 6 and 7 are not adopted.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 7.3 specifies four-layer 2 oz copper. Section 6.4 uses a 5 microhenry LISN, 48 V input, 6 A load, 150 kHz–108 MHz, peak/average detectors, and S1 shielding. Section 6.2.6 describes 48 V, 2-to-8 A and 4-to-8 A, 1 A/microsecond load steps.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-ADI-MT031",
+    "kind": "application_note",
+    "title": "Grounding Data Converters and Solving the Mystery of \"AGND\" and \"DGND\"",
+    "authors": [
+      "Walt Kester",
+      "James Bryant",
+      "Mike Byrne"
+    ],
+    "publisher": "Analog Devices",
+    "year": 2008,
+    "edition_or_revision": "MT-031 tutorial; Rev. A, October 2008; PDF copyright 2009",
+    "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-031.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF p.1: introduction and byline",
+      "PDF pp.4-8: planes, multicard grounding and low internal digital current devices",
+      "PDF pp.10-14: sampling clock, single-card versus multicard grounding, high digital currents and summary"
+    ],
+    "supports": [
+      "ANA-001",
+      "ANA-004"
+    ],
+    "limitations": "Different architectures use different grounding approaches; no single diagram is universal. Not all 17 pages were reviewed. Revision is the October 2008 Rev. A date, not the 2009 copyright date.",
+    "checked_on": "2026-09-23",
+    "evidence": "Page 8 explains that a DGND pin name does not require connection to system digital ground. Pages 13–14 give conditional alternatives for high digital current and state that no single grounding method is optimal in all cases.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-ADI-MT101",
+    "kind": "application_note",
+    "title": "Decoupling Techniques",
+    "authors": [
+      "Walt Kester"
+    ],
+    "publisher": "Analog Devices",
+    "year": 2009,
+    "edition_or_revision": "MT-101 tutorial; Rev. 0, March 2009",
+    "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-101.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-7: decoupling purpose, ferrite caveats, real-capacitor parasitics, capacitor types, local HF loops and LC resonance",
+      "PDF pp.8-13: LC SPICE example and AD8000/AD9445 evaluation-board decoupling experiments; pp.9,11,12 rendered and visually reviewed"
+    ],
+    "supports": [
+      "ANA-002",
+      "ANA-003"
+    ],
+    "limitations": "Author names come from PDF metadata rather than a full cover byline. Technical pages 1–13 were reviewed; references/legal text add no new evidence. Historical component ranges and example values/distances/frequencies/damping do not generalize. Removing decoupling is not merely a placement-distance experiment.",
+    "checked_on": "2026-09-23",
+    "evidence": "Page 3 models ESR/ESL; Figure 6 on page 6 emphasizes low-inductance power and return. Page 7 discusses LC resonance and damping; page 2 notes ferrite bias/nonlinearity. Pages 9–13 distinguish LC simulation from AD8000/AD9445 evaluation-board decoupling-removal experiments.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-ADI-MT095",
+    "kind": "application_note",
+    "title": "EMI, RFI, and Shielding Concepts",
+    "authors": [
+      "Walt Kester"
+    ],
+    "publisher": "Analog Devices",
+    "year": 2009,
+    "edition_or_revision": "MT-095 tutorial; Rev. 0, January 2009",
+    "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-095.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-7: EMC scope, source/path/receiver, coupling mechanisms, common impedance, electric/magnetic coupling and passive filters"
+    ],
+    "supports": [
+      "ANA-001",
+      "ANA-003",
+      "ANA-004",
+      "HS-005"
+    ],
+    "limitations": "Author names come from PDF metadata. This introductory tutorial emphasizes immunity, not a complete product EMC test standard. Only the first seven pages were reviewed; later shielding/regulatory sections were not fully assessed.",
+    "checked_on": "2026-09-23",
+    "evidence": "Pages 2–3 classify source/path/receiver and common-impedance, near-field, and far-field mechanisms. Pages 5–6 distinguish electric/magnetic measures; pages 6–7 discuss filter noise, bias drop, and nonlinearity costs.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-ST-AN2867",
+    "kind": "application_note",
+    "title": "Guidelines for oscillator design on STM8AF/AL/S and STM32 MCUs/MPUs",
+    "authors": [
+      "STMicroelectronics"
+    ],
+    "publisher": "STMicroelectronics",
+    "year": 2026,
+    "edition_or_revision": "AN2867; Rev. 24, February 2026",
+    "url": "https://www.st.com/resource/en/application_note/an2867-oscillator-design-guide-for-stm8afals-stm32-mcus-and-mpus-stmicroelectronics.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF p.1: scope and version",
+      "PDF pp.45-51: sections 7.1-7.4, PCB design guidelines/examples, cleaning and LSE coupling",
+      "PDF p.47 rendered and visually reviewed: Figs.14-16, local oscillator ground/guard and adjacent routing"
+    ],
+    "supports": [
+      "ANA-005"
+    ],
+    "limitations": "Only PCB-related sections were reviewed, not all crystal-selection tables or gain-margin derivations. Layouts described as likely to pass EMC lack actual pass measurements. Ground/guard/case rules apply to supported devices, not every board.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 7.1 addresses short crystal connections, parasitics, and nearby high-speed signals. Pages 48–51 contrast long traces, test points, and coupling with improvements; page 51 discusses cleanliness and specific PC13 effects on LSE.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-NEXPERIA-AN90003",
+    "kind": "application_note",
+    "title": "LFPAK MOSFET thermal design guide",
+    "authors": [
+      "Nexperia B.V."
+    ],
+    "publisher": "Nexperia",
+    "year": 2026,
+    "edition_or_revision": "AN90003; Rev. 5.0, 12 February 2026",
+    "url": "https://assets.nexperia.com/documents/application-note/AN90003.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-4: scope, losses and heat transfer",
+      "PDF pp.10-14: junction-to-ambient paths, PCB limitation, LFPAK56D single-layer simulation assumptions and results",
+      "PDF pp.21-23: LFPAK56D 4-layer-plus-vias simulation assumptions and results"
+    ],
+    "supports": [
+      "PWR-006",
+      "PWR-007"
+    ],
+    "limitations": "Only listed sections, not all 54 pages, were reviewed. Most board results are simulations, not local measurements. LFPAK packaging, 100×100 mm board, 2 oz copper, environment, modeled vias, approximately 1 W examples, and FR4 temperature ranges are not universal ratings.",
+    "checked_on": "2026-09-23",
+    "evidence": "Sections 3.1.1 and 3.2.1 specify board size/thickness, copper, ambient, and natural convection while comparing single-layer and four-layer/via paths. They discuss diminishing benefit from additional copper and checking board-material temperature as well as junction temperature.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-WE-ANP093",
+    "kind": "application_note",
+    "title": "WE-CCMF: Ceramic Common-Mode Filters for EMI Suppression and Signal Integrity in High-Speed Differential Interfaces",
+    "authors": [
+      "Swarnasree Banik",
+      "Robert Schillinger",
+      "Sofie-Marie Wacker"
+    ],
+    "publisher": "Würth Elektronik eiSos",
+    "year": 2026,
+    "edition_or_revision": "ANP093a; 2026/06/11",
+    "url": "https://www.we-online.com/components/products/media/905342",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF p.1: title, authors, version and introduction",
+      "PDF p.6 and pp.8-11: sections 4.1-4.3 and 5, layout, mixed-mode measurement, part-specific summaries and eye-diagram conditions",
+      "PDF p.11 rendered and visually reviewed: Figs.10-11, 10 Gbit/s and 20 Gbit/s examples"
+    ],
+    "supports": [
+      "HS-007"
+    ],
+    "limitations": "Selected sections only, not all 16 pages or the complete referenced ANP007 method. Conclusions differ by part. Fixture/single-ended imbalance can cause artifacts; some prose recommendations and table rankings differ. Signed S-parameter dB and positive attenuation must not be confused. No universal ground/via rule or protocol approval follows.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 4.2 jointly reviews Sdd21, Scc21, and mode conversion. Pages 9–10 compare 748030024, 748020024, and 748032455 layout responses. Page 11 reports that 748030024 at 20 Gbit/s still misses its pass criterion despite equalization improving the eye.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-WE-ANP139",
+    "kind": "application_note",
+    "title": "Enclosure Shielding and EMC: A Comprehensive Guide to Electromagnetic Compatibility",
+    "authors": [
+      "Heinz Zenkner"
+    ],
+    "publisher": "Würth Elektronik eiSos",
+    "year": 2026,
+    "edition_or_revision": "ANP139a; 2026/08/26",
+    "url": "https://www.we-online.com/components/products/media/923990",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF p.1: introduction, scope, author and version",
+      "PDF pp.3-7: sections 2.6-2.7 and 3.1, cable/enclosure connection and experimental setup",
+      "PDF pp.9-10 rendered and visually reviewed: interface-filter reference connection and Figs.9-12"
+    ],
+    "supports": [
+      "ANA-006",
+      "HS-005"
+    ],
+    "limitations": "Only listed sections, not all 23 pages or later absorber experiments. High-frequency shield advice cannot override isolation or low-frequency ground offsets. Figure 10 caption/text descriptions conflict, so attenuation figures such as 25 dB are not adopted as rules.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 3.1 uses a roughly 10–500 MHz comb source, D-Sub connections, termination box, H-field probe, and cable-current clamp to compare contacts. Pages 9–10 show dependence of interface filtering on a low-impedance enclosure reference.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-MICROCHIP-AN2519",
+    "kind": "application_note",
+    "title": "AVR Microcontroller Hardware Design Considerations",
+    "authors": [
+      "Microchip Technology Inc."
+    ],
+    "publisher": "Microchip Technology",
+    "year": 2017,
+    "edition_or_revision": "AN2519; DS00002519A; 2017",
+    "url": "https://ww1.microchip.com/downloads/en/AppNotes/00002519A.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-8: scope, power/decoupling and RESET connection including external switch",
+      "PDF p.12: section 4.3.1 external reset circuitry and PDI",
+      "PDF p.17: sections 5.5-5.6, RTC crystal and PCB layout"
+    ],
+    "supports": [
+      "ANA-002",
+      "ANA-005",
+      "ANA-007"
+    ],
+    "limitations": "Historical guide for the listed AVR devices/programmers, not all 27 pages or programming interfaces. AVCC, decoupling, pull-up, RC, and protection choices need exact-device review. RESET may share PDI, DebugWIRE, or high-voltage programming, so a generic protection/filter recipe is inappropriate.",
+    "checked_on": "2026-09-23",
+    "evidence": "Page 5 distinguishes low average current from edge transients. Pages 7–8 discuss reset protection and switch-discharge parasitics. Page 12 notes that PDI uses RESET as a clock and extra filtering can disrupt programming/debug.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SPRABI1",
+    "kind": "application_note",
+    "title": "DDR3 Design Requirements for KeyStone Devices",
+    "authors": [
+      "Texas Instruments"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2022,
+    "edition_or_revision": "SPRABI1D; January 2018, revised July 2022",
+    "url": "https://www.ti.com/lit/an/sprabi1/sprabi1.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1,3-4,6: scope, balanced-T and fly-by topology, leveling and prerequisites",
+      "PDF pp.9-10: section 4.7 electrical interface and overshoot/undershoot requirements",
+      "PDF pp.14-20: termination, stackup, net classes, address/control, data byte lanes and clock routing"
+    ],
+    "supports": [
+      "INT-001",
+      "INT-002",
+      "INT-003",
+      "INT-004",
+      "INT-010"
+    ],
+    "limitations": "Listed sections only, not all 34 pages. Applies to the specified TI KeyStone DDR3 platform, not every DDR/LPDDR interface. Impedances, 80/40 mil stubs, skew, via counts, terminations, and layer counts are not universal. Incomplete VTT/clock-termination wording requires exact-device corroboration, not guessed values or an unbuffered divider.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 3.1 distinguishes balanced-T, fly-by, and leveling. Section 6.2 locates external termination at line ends and requires complete-parasitic simulation when evaluating omission. Section 6.3.1 groups address/control, DQ/DQS, and CK with continuous references and per-load matching.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SLLA272",
+    "kind": "application_note",
+    "title": "The RS-485 Design Guide",
+    "authors": [
+      "Thomas Kugelstadt"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2021,
+    "edition_or_revision": "SLLA272D; February 2008, revised May 2021",
+    "url": "https://www.ti.com/lit/an/slla272d/slla272d.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-3: physical-layer scope, topology, cable, termination and stub electrical length",
+      "PDF pp.4-5: failsafe bias, bus loading, data rate/cable length and node capacitance/spacing",
+      "PDF pp.6-7: grounding, remote ground potentials and galvanic isolation"
+    ],
+    "supports": [
+      "INT-001",
+      "INT-005",
+      "INT-007",
+      "INT-010"
+    ],
+    "limitations": "Pages 1–7 reviewed; references/legal pages are not added evidence. The 120 ohm, one-tenth-edge, unit-load, and bias examples depend on device, medium, load, and application. This defines no upper-layer protocol or universal node-count guarantee; grounding/isolation need system review.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 2 identifies RS-485 as an electrical layer. Section 6 relates termination to line impedance and stub one-way delay to edge time. Sections 7–10 combine bias, loading, and capacitance; section 11 covers ground offset/loops and signal/power isolation.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SLLA270",
+    "kind": "application_note",
+    "title": "Controller Area Network Physical Layer Requirements",
+    "authors": [
+      "Steve Corrigan"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2008,
+    "edition_or_revision": "SLLA270; January 2008",
+    "url": "https://www.ti.com/lit/an/slla270/slla270.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF p.1: title, author, date and classic high-speed CAN scope",
+      "PDF pp.4-8: physical layer, cable length/rate, shield, grounding, standard/split termination and connectors",
+      "PDF pp.9-11: chokes, stub/critical length, isolation and total delay, bit timing and node capacitance"
+    ],
+    "supports": [
+      "INT-001",
+      "INT-006",
+      "INT-007",
+      "INT-010"
+    ],
+    "limitations": "Selected pages of a 2008 classic high-speed CAN guide; not CAN FD/XL or every current ISO 11898 version. The 120 ohm, stub, 4.7 nF, and delay values are examples. Frequency expressed as Mbps in split-termination prose is not directly usable. Pigtails/single-point grounding are not universal EMC/safety rules.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 4.5 covers end terminations and split termination; 4.8 explains stubs through edge and round-trip propagation; 4.9 budgets isolator/transceiver/cable/controller delay; 4.11 discusses node capacitance and uneven spacing.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SLLA284",
+    "kind": "application_note",
+    "title": "Digital Isolator Design Guide",
+    "authors": [
+      "Texas Instruments"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2023,
+    "edition_or_revision": "SLLA284G; July 2022, revised September 2023",
+    "url": "https://www.ti.com/lit/an/slla284/slla284.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF p.1: title, scope and revision",
+      "PDF pp.7-8: isolated RS-485 examples and isolation, timing, CMTI and package parameters",
+      "PDF pp.10-18: PCB material, layer stack, creepage, impedance, reference planes, routing, vias and decoupling"
+    ],
+    "supports": [
+      "INT-001",
+      "INT-007",
+      "INT-008",
+      "INT-009",
+      "INT-010"
+    ],
+    "limitations": "Selected sections, not all 21 pages. An application note does not replace exact device and product-safety requirements. Four layers, 3W, slots over 1 mm, two vias per end, and example impedances are conditional. Continuous references remain inside one isolation domain; least-inductance wording is not a general definition of impedance.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 3.1 distinguishes working/transient withstand, delay, skew, CMTI, and package. Sections 4.2–4.3 describe the illustrated all-layer conductor keepout and slots; 4.4–4.8 address same-domain reference continuity, short routes, transition returns, and local decoupling.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SLUA271",
+    "kind": "application_note",
+    "title": "QFN and SON PCB Attachment",
+    "authors": [
+      "Steve Kummerl",
+      "Bernhard Lange",
+      "Dominic Nguyen"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2023,
+    "edition_or_revision": "SLUA271C; June 2002, revised December 2023",
+    "url": "https://www.ti.com/lit/an/slua271c/slua271c.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-4: scope, revision, contents, package introduction and essentials for assembly quality",
+      "PDF pp.5-12: land pads, exposed pad/thermal vias, solder mask, finish, bending, paste and stencil; pp.8,12 rendered and visually reviewed",
+      "PDF pp.13-15: placement, board-specific reflow profiles, cleaning and X-ray/visual inspection"
+    ],
+    "supports": [
+      "MFG-001",
+      "MFG-002",
+      "MFG-003",
+      "MFG-004",
+      "MFG-005",
+      "MFG-006"
+    ],
+    "limitations": "Pages 1–15 reviewed, not all 21 pages or rework sections. Listed TI QFN/SON context; dimensions, 0.125 mm stencil, 50–70% printed coverage, void/coverage examples, and reflow counts are not universal. Cited IPC/JEDEC documents were not thereby reviewed. X-ray/AOI terminology and side-fillet statements need care for modern wettable-flank packages. MFG-006 test-access/revision rules are synthesis.",
+    "checked_on": "2026-09-23",
+    "evidence": "Section 3.4 covers soldered exposed pads, optional thermal vias, solder loss, and gas-trapping tradeoffs. Section 4.4 reduces center paste to prevent floating. Section 5.2 measures actual joint temperatures; 5.3–5.4 address residues and hidden joints. Figure 4-3 distinguishes copper, mask, and paste geometry.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  },
+  {
+    "id": "VENDOR-TI-SLMA002",
+    "kind": "application_note",
+    "title": "PowerPAD Thermally Enhanced Package",
+    "authors": [
+      "Steven Kummerl"
+    ],
+    "publisher": "Texas Instruments",
+    "year": 2018,
+    "edition_or_revision": "SLMA002H; November 1997, revised July 2018",
+    "url": "https://www.ti.com/lit/an/slma002h/slma002h.pdf",
+    "doi": null,
+    "isbn": null,
+    "access_status": "partial_content_reviewed",
+    "reviewed_sections": [
+      "PDF pp.1-2: title, author, revision, scope and package-to-board thermal path",
+      "PDF pp.4-12: PCB thermal lands, thermal via construction, stencil determination and assembly/X-ray characterization; pp.11-12 rendered and visually reviewed",
+      "PDF pp.13-15: reflow suggestion, MSL/classification context, installation summary and repair overview/removal"
+    ],
+    "supports": [
+      "MFG-001",
+      "MFG-002",
+      "MFG-003",
+      "MFG-004",
+      "MFG-005",
+      "MFG-006"
+    ],
+    "limitations": "Listed pages only, not all 31 pages or later thermal/rework appendices. PowerPAD examples do not define all QFN processes. Via size, 1:1 stencil, coverage, preheat, and reflow need actual device/board/paste/thermal conditions. Classification temperature differs from a solder profile. Figures 12–13 are thermal models, not production lifetime results. MFG-006 DFT/revision rules are synthesis.",
+    "checked_on": "2026-09-23",
+    "evidence": "Sections 2.3–2.4 require device-specific dimensions and pad nets and discuss via thermal/solder effects and direct thermal connections. Section 2.5 gives a conditional 1:1 aperture differing from SLUA271 windowing. Section 3.1 requires process/joint/thermal characterization and discusses X-ray; 3.2 combines paste, equipment, board, and moisture sensitivity.",
+    "review_origin": "Inherited research record from dh118713-oss/pcb-routing-knowledge at 13a9cee427fd5f247e0ebfde1cbc3524ac9e634c; not newly reverified during curation."
+  }
+]
