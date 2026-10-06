@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "board_revision": "synthetic-demo-r1",
+  "checks": [
+    {
+      "id": "vcc-width",
+      "status": "fail",
+      "rationale": "The synthetic VCC segment is 0.3 mm wide, below this example requirement of 0.5 mm.",
+      "evidence": [
+        {
+          "artifact": "examples/README.md",
+          "locator": "Synthetic observations: segment-17",
+          "board_revision": "synthetic-demo-r1"
+        }
+      ]
+    },
+    {
+      "id": "return-path",
+      "status": "unknown",
+      "rationale": "The example provides no reference-plane geometry; a pass cannot be established.",
+      "evidence": []
+    }
+  ]
+}

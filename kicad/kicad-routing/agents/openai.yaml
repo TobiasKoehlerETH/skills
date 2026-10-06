@@ -1,0 +1,6 @@
+interface:
+  display_name: "KiCad Routing"
+  short_description: "Evidence-backed KiCad placement, routing, and review"
+  default_prompt: "Use $kicad-routing to inspect this KiCad project, establish sourced constraints, perform the requested routing, and review the resulting geometry and evidence."
+policy:
+  allow_implicit_invocation: true

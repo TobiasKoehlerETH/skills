@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "board_revision": "synthetic-demo-r1",
+  "schematic_revision": "synthetic-schematic-r1",
+  "constraints_revision": "synthetic-constraints-r1",
+  "design_complexity": {
+    "level": "beginner_simple",
+    "rationale": "Synthetic low-speed, single-supply MCU fixture demonstrating fields and the evidence loop, not a real board assessment.",
+    "evidence": [
+      {
+        "kind": "design_input",
+        "id": "synthetic-beginner-board",
+        "locator": "examples/README.md#synthetic-requirements"
+      }
+    ]
+  },
+  "scope": "Synthetic interface example: VCC width and clock return path only; not a complete board check set.",
+  "checks": [
+    {
+      "id": "vcc-width",
+      "rule_id": "PROJECT-DEMO-001",
+      "target": "VCC",
+      "acceptance_criterion": "Every VCC conductor segment is at least 0.5 mm for this synthetic project requirement; this is not a general power trace width.",
+      "method": "geometry",
+      "basis": [
+        {
+          "kind": "project_requirement",
+          "id": "DEMO-REQ-01",
+          "locator": "examples/README.md#synthetic-requirements"
+        }
+      ]
+    },
+    {
+      "id": "return-path",
+      "rule_id": "PROJECT-DEMO-002",
+      "target": "CLK reference copper",
+      "acceptance_criterion": "Review reference-conductor continuity along the complete example CLK path; connectivity alone is not sufficient evidence.",
+      "method": "engineering_review",
+      "basis": [
+        {
+          "kind": "project_requirement",
+          "id": "DEMO-REQ-02",
+          "locator": "examples/README.md#synthetic-requirements"
+        }
+      ]
+    }
+  ]
+}
