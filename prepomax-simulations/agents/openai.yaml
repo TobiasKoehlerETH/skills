@@ -1,0 +1,4 @@
+interface:
+  display_name: "PrePoMax Simulations"
+  short_description: "Speed up PrePoMax simulation workflows reliably"
+  default_prompt: "Use $prepomax-simulations to find the fastest defensible simulation workflow, reuse valid work, and verify the results."
