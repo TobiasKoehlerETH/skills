@@ -13,8 +13,12 @@ Reusable KiCad workflows for this skill collection:
   outputs and reports.
 - [Production packages](kicad-production/SKILL.md) — board-named Gerber ZIPs,
   JLCPCB BOM/CPL files, and complete cleanup of export helpers.
+- [Agent design workflow](kicad-agent-design/SKILL.md) — lay out from
+  immutable decisions, datasheet blocks, and zero-violation checks.
 
-These skills are adapted and neutralized from
-[American-Embedded/kistack](https://github.com/American-Embedded/kistack). See
+The schematic, review, BOM, export, and production skills are adapted and
+neutralized from
+[American-Embedded/kistack](https://github.com/American-Embedded/kistack).
+The agent design workflow was written for this collection. See
 [kicad-third-party-notice.md](kicad-third-party-notice.md) for attribution and
 license terms.

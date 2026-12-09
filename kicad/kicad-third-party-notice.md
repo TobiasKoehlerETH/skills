@@ -1,12 +1,23 @@
 # KiCad skill adaptation notice
 
-The KiCad skill material in this collection is adapted from
+`kicad-schematic`, `kicad-pcb-review`, `kicad-gerber-review`, `kicad-bom`,
+`kicad-export`, and `kicad-production` are adapted from
 [American-Embedded/kistack](https://github.com/American-Embedded/kistack),
 retrieved on 2026-09-02. The adaptation removes source-specific branding and
 vendor assumptions, rewrites the operational guidance, and retains the
 portable KiCad CLI reference material and placement-conversion helper.
 
-The upstream repository provides the following license notice:
+`kicad-routing` documents its own sources in
+[kicad-routing/references/provenance.md](kicad-routing/references/provenance.md).
+
+`kicad-agent-design` is not from either of those upstreams. It turns a
+conference slide, "Design guidelines for your Agent - General tricks"
+(Switzerland Innovation / Event Hangar, 09.12.2026, slide 91), into a
+workflow for this collection. The speaker's name is not legible on the slide.
+
+The kistack repository provides the following license notice. It covers
+`kicad-schematic`, `kicad-pcb-review`, `kicad-gerber-review`, `kicad-bom`,
+`kicad-export`, and `kicad-production`:
 
 Copyright 2026 American Embedded, LLC
 
