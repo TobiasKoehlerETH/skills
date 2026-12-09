@@ -1,0 +1,22 @@
+{
+  "notes": "Synthetic example for the checker. Distances, current, and copper thickness are not recommended design values.",
+  "ground_nets": ["GND"],
+  "ground_layer": "B.Cu",
+  "dense_side": "F.Cu",
+  "decoupling_max_mm": 2.0,
+  "via_after_cap_max_mm": 1.0,
+  "ground_via_max_mm": 1.0,
+  "blocks": ["U1", "C1"],
+  "decoupling": [
+    {"ic": "U1", "pin": "1", "capacitor": "C1"}
+  ],
+  "currents": [
+    {
+      "net": "VCC",
+      "current_a": 1.0,
+      "temp_rise_c": 10,
+      "copper_um": 35,
+      "external": true
+    }
+  ]
+}

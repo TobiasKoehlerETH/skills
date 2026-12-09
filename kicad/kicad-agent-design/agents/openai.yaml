@@ -1,0 +1,6 @@
+interface:
+  display_name: "KiCad Agent Design"
+  short_description: "Immutable decisions, datasheet blocks, and zero-violation layout checks"
+  default_prompt: "Use $kicad-agent-design to place and route this KiCad board from the repo's decisions and datasheets, then run the layout checks to a zero-violation result."
+policy:
+  allow_implicit_invocation: true
